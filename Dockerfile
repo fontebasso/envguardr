@@ -1,4 +1,4 @@
-FROM node@sha256:f8e5d4bb28fa55c74f1345166a082a10b7c68f22304350c1ce0d18358ae94996 AS builder
+FROM node@sha256:649bf8f021a612ea9e7f65ca019962367d0da8a51eda87f42ea53ccd2f280a5f AS builder
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
